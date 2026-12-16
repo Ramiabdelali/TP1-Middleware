@@ -14,6 +14,10 @@ body:json {
   {"email": "{{newEmail}}", "username": "Newcomer", "password": "{{password}}"}
 }
 
+vars:pre-request {
+  baseUrl: http://localhost:8080
+}
+
 script:pre-request {
   bru.setVar("newEmail", "user" + Date.now() + "@test.org");
 }

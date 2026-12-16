@@ -7,9 +7,13 @@ auth:basic {
   password: {{password}}
 }
 
+vars:pre-request {
+  baseUrl: http://localhost:8080
+}
+
 docs {
   # TP1 Listings API — verification requests
-
+  
   Every request authenticates as alice (HTTP Basic) unless it says otherwise.
   1. Select the environment `local` (top right).
   2. Run the folder `Setup - accounts` once per fresh database.
